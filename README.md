@@ -61,5 +61,5 @@ text-file-analyzer/
 ├── main.py               # Menu-driven CLI loop and exception handling
 ├── sample.txt            # Sample input text file with paragraphs and email IDs
 ├── sample_backup.txt     # Backup copy generated via Option 2
-├── analysis_report.txt   # Timestamped report generated via Option 8
+├── how to run            # steps to follow runn
 └── README.md             # Project documentation
