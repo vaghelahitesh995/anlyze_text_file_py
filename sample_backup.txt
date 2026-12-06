@@ -1,0 +1,10 @@
+Python is easy to learn and Python is powerful for data analysis.
+We use Python scripts to clean text, count words, and automate tasks.
+For support, reach out to support@example.com or alex.sharma@techmail.org.
+```[cite: 7]
+
+### How This File Is Created in the Project
+* **Automatically via Menu Option `2`:** Run `python main.py`, load `sample.txt`, choose `2` (*Backup file*), and enter `sample_backup.txt` (or another backup filename)[cite: 2, 3, 4].
+* **Safe Copy Behavior:** Uses `shutil.copy2` to duplicate the file while blocking any attempt to overwrite the original `sample.txt`[cite: 5, 8].
+
+Would you like to create a short project report (**Problem, Method, Results, Conclusion**) next for your GitHub deliverables?
