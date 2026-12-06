@@ -1,6 +1,5 @@
 # Text File Analyzer
-
-A menu-driven Python command-line application that reads a plain-text file, creates safe backups without overwriting the original file, performs word and character statistics, extracts email IDs using regular expressions, and saves timestamped analysis reports.
+Text File Analyzer is a menu-driven Python command-line application that reads a plain-text file, creates safe backups without overwriting the original file, computes line, word, and character counts, lists unique words alphabetically, tracks word frequencies and top 5 words, searches for specific words, extracts email addresses using regular expressions, and saves timestamped analysis reports.
 
 ---
 
