@@ -1,0 +1,19 @@
+TEXT FILE ANALYZER ====
+1. Display file
+2. Backup file
+3. File statistics
+4. Unique words
+5. Word frequency
+6. Search a word
+7. Extract email IDs
+8. Save report
+0. Exit
+Enter your choice:
+>>
+Lines : 2
+Words : 7
+Characters : 61
+Enter word:
+>> Python
+'python' occurs 2 times.
+info@example.com
