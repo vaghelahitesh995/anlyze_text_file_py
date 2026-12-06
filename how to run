@@ -1,0 +1,5 @@
+git clone [https://github.com/](https://github.com/)<your-username>/text-file-analyzer.git
+cd text-file-analyzer
+
+  run the main program
+python main.py
