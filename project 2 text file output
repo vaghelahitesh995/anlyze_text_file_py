@@ -1,0 +1,47 @@
+TEXT FILE ANALYZER REPORT
+Generated On : 2026-10-06 09:41:51
+Source File  : sample.txt
+========================================
+FILE STATISTICS
+Lines        : 3
+Words        : 30
+Characters   : 211
+
+UNIQUE WORDS (ALPHABETICAL)
+analysis, and, automate, clean, count, data, easy, for, is, learn, or, out, powerful, python, reach, scripts, support, tasks, text, to, use, we, words
+
+TOP 5 MOST FREQUENT WORDS
+1. python : 3
+2. to : 3
+3. and : 2
+4. for : 2
+5. is : 2
+
+ALL WORD FREQUENCIES
+analysis : 1
+and : 2
+automate : 1
+clean : 1
+count : 1
+data : 1
+easy : 1
+for : 2
+is : 2
+learn : 1
+or : 1
+out : 1
+powerful : 1
+python : 3
+reach : 1
+scripts : 1
+support : 1
+tasks : 1
+text : 1
+to : 3
+use : 1
+we : 1
+words : 1
+
+EXTRACTED EMAIL IDS
+support@example.com
+alex.sharma@techmail.org
