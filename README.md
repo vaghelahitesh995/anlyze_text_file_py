@@ -57,8 +57,8 @@ A menu-driven Python command-line application that reads a plain-text file, crea
 
 ```text
 text-file-analyzer/
-├── text_analyzer.py      # User-defined module with TextAnalyzer class & cleaning logic
-├── main.py               # Menu-driven CLI loop and exception handling
+├── test.utils            # test data function examples
+├── main.py               # User-defined module with TextAnalyzer class & cleaning logic
 ├── sample.txt            # Sample input text file with paragraphs and email IDs
 ├── sample_backup.txt     # Backup copy generated via Option 2
 ├── how to run            # steps to follow runn
